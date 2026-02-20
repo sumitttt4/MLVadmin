@@ -1,0 +1,17 @@
+# MLV Admin Brand Guidelines
+
+1. **Brand Identity / Styling**
+   - Theme: Clean, high-contrast light theme.
+   - Backgrounds: Use `bg-slate-50` for large areas, `bg-white` for cards.
+   - Primary Brand Color: Maroon (`#800000` / `brand-maroon`).
+
+2. **Typography**
+   - **Body Font:** Inter
+   - **Display/Heading Font:** Playfair Display (for premium serif accents, like the logo or main titles)
+
+3. **Icons & Emojis**
+   - **NEVER** use emojis anywhere in the UI or codebase.
+   - **ALWAYS** use `lucide-react` icons.
+
+4. **Component Library**
+   - Use Shadcn UI components exclusively for interface elements (Sheets, Dialogs, Inputs, Buttons, etc.).
